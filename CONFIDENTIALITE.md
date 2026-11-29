@@ -1,0 +1,54 @@
+# Politique de confidentialité de Jisro
+
+Dernière mise à jour : 29 novembre 2026
+
+Jisro est une application qui échange des fichiers, des liens, du texte copié et des captures d'écran entre ton téléphone Android et ton PC Windows, **directement sur ton réseau Wi-Fi**.
+
+## En bref
+
+- **Aucun compte**, aucune inscription.
+- **Aucune donnée collectée** par l'éditeur de Jisro : rien n'est envoyé sur Internet, ni à nous, ni à personne d'autre.
+- **Aucune publicité**, aucun outil de mesure d'audience, aucun pisteur.
+- Tes fichiers vont **seulement de ton téléphone à ton PC** (et inversement), par une connexion **chiffrée**.
+
+## Ce que Jisro utilise, et pourquoi
+
+| Donnée | À quoi elle sert | Où elle va |
+|---|---|---|
+| Fichiers, dossiers, liens, textes que **tu choisis** d'envoyer | Les transférer | Uniquement vers ton PC appairé, sur ton Wi-Fi |
+| Captures d'écran (seulement si tu actives « Envoyer les captures automatiquement ») | Les envoyer à ton PC dès qu'elles sont prises | Uniquement vers ton PC appairé |
+| Nom du téléphone, marque, modèle, niveau de batterie, état de charge, prénom (si tu l'indiques) | Afficher ton téléphone dans Jisro sur ton PC | Uniquement vers ton PC appairé |
+| Historique des transferts | Te permettre de retrouver, rouvrir ou renvoyer un fichier | Reste sur ton téléphone et sur ton PC |
+| Adresse de ton PC sur le Wi-Fi, clé d'appairage, empreinte du certificat | Reconnaître ton PC et chiffrer la connexion | Reste sur ton téléphone |
+
+Jisro ne lit **jamais** tes photos, fichiers ou textes copiés sans que tu le demandes. Pour les captures d'écran automatiques, il regarde seulement le dossier des captures d'écran.
+
+## Autorisations Android
+
+- **Internet / état du réseau** : parler à ton PC sur ton Wi-Fi local (pas à Internet).
+- **Notifications** (demandée avec une explication) : te prévenir quand un fichier arrive.
+- **Photos** (demandée seulement si tu actives les captures automatiques) : trouver les nouvelles captures d'écran.
+- **Service en arrière-plan, démarrage du téléphone** (seulement si tu actives la réception en arrière-plan) : recevoir les fichiers du PC même quand Jisro est fermé.
+
+Tu peux retirer ces autorisations à tout moment dans les paramètres d'Android.
+
+## Services tiers
+
+- **Scanner de QR code de Google** (services Google Play) : lit le QR code affiché par ton PC pour l'appairage. L'image est analysée sur le téléphone. Voir la politique de confidentialité de Google.
+- **Mises à jour de Jisro pour PC** : le PC vérifie sur GitHub s'il existe une nouvelle version et la télécharge. Aucune donnée personnelle n'est envoyée ; GitHub voit seulement une demande de téléchargement, comme pour tout site web.
+
+## Sécurité
+
+L'appairage se fait par QR code (ou par un code à 6 chiffres affiché par ton PC). Ensuite, la connexion entre ton téléphone et ton PC est chiffrée (TLS), et ton téléphone n'accepte que le certificat de ton PC. « Retirer cet appareil », sur le téléphone ou sur le PC, coupe l'accès.
+
+## Conservation et suppression
+
+Toutes les données restent sur tes appareils. Pour tout effacer : supprime l'historique dans Jisro, ou désinstalle l'application (sur le téléphone et sur le PC). Les fichiers reçus restent dans le dossier Téléchargements › Jisro jusqu'à ce que tu les supprimes.
+
+## Enfants
+
+Jisro ne s'adresse pas spécialement aux enfants et ne collecte aucune donnée, y compris sur eux.
+
+## Contact
+
+Pour toute question : ouvre une demande (« Issue ») sur https://github.com/Manam011/jisro.
