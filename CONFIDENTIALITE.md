@@ -1,6 +1,6 @@
 # Politique de confidentialité de Jisro
 
-Dernière mise à jour : 29 novembre 2026
+Dernière mise à jour : 4 décembre 2026
 
 Jisro est une application qui échange des fichiers, des liens, du texte copié et des captures d'écran entre ton téléphone Android et ton PC Windows, **directement sur ton réseau Wi-Fi**.
 
@@ -17,17 +17,18 @@ Jisro est une application qui échange des fichiers, des liens, du texte copié 
 |---|---|---|
 | Fichiers, dossiers, liens, textes que **tu choisis** d'envoyer | Les transférer | Uniquement vers ton PC appairé, sur ton Wi-Fi |
 | Captures d'écran (seulement si tu actives « Envoyer les captures automatiquement ») | Les envoyer à ton PC dès qu'elles sont prises | Uniquement vers ton PC appairé |
-| Nom du téléphone, marque, modèle, niveau de batterie, état de charge, prénom (si tu l'indiques) | Afficher ton téléphone dans Jisro sur ton PC | Uniquement vers ton PC appairé |
+| Dernières photos de ton téléphone (seulement si tu autorises l'accès aux photos) | Les afficher en petit dans l'onglet Envoyer, pour que tu choisisses celles à envoyer | Restent sur ton téléphone ; une photo ne part que si tu l'envoies |
+| Nom du téléphone, marque, modèle, niveau de batterie, état de charge, espace de stockage libre, prénom (si tu l'indiques) | Afficher ton téléphone dans Jisro sur ton PC | Uniquement vers ton PC appairé |
 | Historique des transferts | Te permettre de retrouver, rouvrir ou renvoyer un fichier | Reste sur ton téléphone et sur ton PC |
 | Adresse de ton PC sur le Wi-Fi, clé d'appairage, empreinte du certificat | Reconnaître ton PC et chiffrer la connexion | Reste sur ton téléphone |
 
-Jisro ne lit **jamais** tes photos, fichiers ou textes copiés sans que tu le demandes. Pour les captures d'écran automatiques, il regarde seulement le dossier des captures d'écran.
+Jisro n'envoie **jamais** tes photos, fichiers ou textes copiés sans que tu le demandes. Si tu l'autorises, il affiche tes dernières photos dans l'onglet Envoyer (sans les envoyer) ; pour les captures d'écran automatiques, il regarde seulement le dossier des captures d'écran.
 
 ## Autorisations Android
 
 - **Internet / état du réseau** : parler à ton PC sur ton Wi-Fi local (pas à Internet).
 - **Notifications** (demandée avec une explication) : te prévenir quand un fichier arrive.
-- **Photos** (demandée seulement si tu actives les captures automatiques) : trouver les nouvelles captures d'écran.
+- **Photos** (demandée seulement quand tu actives les captures automatiques ou touches « Autoriser » sous les photos récentes) : trouver les nouvelles captures d'écran et afficher tes dernières photos dans l'onglet Envoyer.
 - **Service en arrière-plan, démarrage du téléphone** (seulement si tu actives la réception en arrière-plan) : recevoir les fichiers du PC même quand Jisro est fermé.
 
 Tu peux retirer ces autorisations à tout moment dans les paramètres d'Android.
