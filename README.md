@@ -1,5 +1,7 @@
 <p align="right"><b>English</b> · <a href="README.fr.md">Français</a></p>
 
+<p align="center"><img width="96" alt="Jisro icon" src="images/icone.png" /></p>
+
 <h1 align="center">Jisro</h1>
 
 <p align="center">
